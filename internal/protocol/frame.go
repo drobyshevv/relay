@@ -1,6 +1,6 @@
 package protocol
 
-const maxPayloadSize = 32 * 1024 //32 KiB
+const MaxPayloadSize = 32 * 1024 //32 KiB
 
 const (
 	OPEN uint16 = iota + 1

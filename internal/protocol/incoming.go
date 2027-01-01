@@ -29,7 +29,7 @@ func DecodeHeader(rawHeader []byte) (Header, error) {
 	header.ID = id
 	// rules
 
-	if contentLn > maxPayloadSize {
+	if contentLn > MaxPayloadSize {
 		return Header{}, fmt.Errorf("conten length exceeds the maximum size")
 	}
 
